@@ -1,0 +1,16 @@
+metric,value
+total_samples,249.0
+mission_samples,105.0
+recording_duration_s,49.768
+mission_duration_s,20.9
+average_sampling_rate_hz,4.983121684616621
+planned_distance_m,79.99533876363029
+estimated_mission_distance_m,82.66234842542717
+mean_cross_track_error_m,0.2050219906309178
+max_cross_track_error_m,0.5493584880334944
+rmse_cross_track_error_m,0.24717203834798926
+p95_cross_track_error_m,0.48997089460662824
+max_speed_m_s,10.908146795015979
+mean_speed_m_s,4.119981638213876
+mean_mission_height_m,5.056761419205438
+height_rmse_m,0.10455450078768933
